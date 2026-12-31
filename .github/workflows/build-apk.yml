@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download Twinly source
         run: |
-          curl -L -o twinly.zip "https://muse.ai/files/1571195226077246/1709021097591826/yiitmbfz8zh7epnu8xsrcu42/twinly-android-v1.zip"
+          curl -L -o twinly.zip "https://muse.ai/files/1571195226077246/1819731422425077/ajudtlvsgm8ai1uiv60e1eeu/twinly-android-v2.zip"
           unzip -o twinly.zip
           cp -r twinly-android/. .
       - uses: actions/setup-java@v4
